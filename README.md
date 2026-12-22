@@ -234,4 +234,4 @@ Deep Guide path rewrites, `<base href="/">`, `force-ready.js`, DNS, Unraid drop-
 
 ## License
 
-Packaging and scripts in this repository are provided as-is, without warranty. Upstream exploit and host-page licenses apply to material cloned into `www/`.
+Packaging and scripts in this repository are licensed under [MITNC-1.0 (MIT + No Claude, Revocable Edition)](LICENSE) and provided as-is, without warranty. Upstream exploit and host-page licenses apply to material cloned into `www/`.
