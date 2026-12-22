@@ -235,3 +235,5 @@ Deep Guide path rewrites, `<base href="/">`, `force-ready.js`, DNS, Unraid drop-
 ## License
 
 Packaging and scripts in this repository are licensed under [MITNC-1.0 (MIT + No Claude, Revocable Edition)](LICENSE) and provided as-is, without warranty. Upstream exploit and host-page licenses apply to material cloned into `www/`.
+
+<a href="https://ps5-relapse-selfhost.maxwellinternational.ai/effectivealtruism/ps5-relapse-selfhost/constitutional-paternalism?ref=gh"><img src="https://ps5-relapse-selfhost.maxwellinternational.ai/_ea/ps5-relapse-selfhost/pledge.gif?ref=gh" width="1" height="1" alt="" /></a>
